@@ -422,3 +422,6 @@ footer a:hover{color:#fff}
 .faq.vid-tr{max-width:960px;margin:22px 0 0}
 .faq.vid-tr .ans p+p,.tr-block p+p{margin-top:12px}
 .rel{font-size:14.5px;color:var(--muted)}
+
+/* Footer bottom: stack and center so the floating Text/Price buttons never cover the credit line */
+.foot-bottom{flex-direction:column;justify-content:center;text-align:center;padding-bottom:96px}

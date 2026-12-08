@@ -391,3 +391,6 @@ footer a:hover{color:#fff}
   .mobile-open .drop.mega{min-width:0;max-height:none;overflow:visible;padding:4px 0 10px 14px;gap:10px}
   .mobile-open .drop.mega .towns{grid-template-columns:1fr 1fr}
 }
+
+/* Footer bottom: stack and center so the floating Text/Price buttons never cover the credit line */
+.foot-bottom{flex-direction:column;justify-content:center;text-align:center;padding-bottom:96px}
